@@ -1,0 +1,7 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#202124"><title>AI Help</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
+<body><header><h1>AI Help</h1><button id="theme">테마 변경</button></header><main>
+<section><h2>체크리스트</h2><form id="project"><input name="text" required maxlength="80" aria-label="프로젝트 이름" placeholder="프로젝트 이름"><button>프로젝트 추가</button></form><select id="projects" aria-label="프로젝트 선택"></select><div id="list"></div></section>
+<section><h2>음성 녹음</h2><button id="record">녹음 시작</button> <button id="stop" disabled>중단 및 저장</button><p id="voice-status" role="status"></p><ul id="voice"></ul></section>
+<section><h2>이미지에서 글자 추출</h2><label>이미지 선택 <input id="image" type="file" accept="image/*"></label> <button id="ocr">텍스트 추출</button><p id="ocr-status" role="status"></p><textarea id="result" rows="5" aria-label="추출된 텍스트"></textarea><button id="copy">복사</button></section>
+<section><h2>빠른 복사</h2><form id="note"><textarea name="text" required aria-label="빠른 복사 메모" placeholder="여러 줄 메모 입력"></textarea><button>메모 추가</button></form><ul id="notes"></ul></section><p id="status" role="status"></p>
+</main></body></html>
